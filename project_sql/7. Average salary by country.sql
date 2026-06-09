@@ -1,0 +1,11 @@
+-- Analyzes country-wise salary trends to identify the highest-paying job markets.
+
+SELECT job_country,
+       COUNT(*) AS total_jobs,
+       ROUND(AVG(salary_year_avg)::NUMERIC, 2) AS avg_salary,
+       MAX(salary_year_avg) AS max_salary,
+       MIN(salary_year_avg) AS min_salary
+FROM data_jobs
+WHERE salary_year_avg IS NOT NULL
+GROUP BY job_country
+ORDER BY avg_salary DESC;

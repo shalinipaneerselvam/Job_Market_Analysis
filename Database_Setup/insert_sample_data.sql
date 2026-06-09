@@ -1,0 +1,35 @@
+INSERT INTO data_jobs VALUES
+('Data Analyst','Junior Data Analyst','Chennai','LinkedIn','Full-time',TRUE,'India','2026-01-10',FALSE,TRUE,'India','Yearly',650000),
+('Data Analyst','Data Analyst','Bangalore','Naukri','Full-time',TRUE,'India','2026-01-12',FALSE,TRUE,'India','Yearly',750000),
+('Data Analyst','Senior Data Analyst','Hyderabad','Indeed','Full-time',FALSE,'India','2026-01-15',FALSE,TRUE,'India','Yearly',1200000),
+('Data Scientist','Data Scientist','Mumbai','LinkedIn','Full-time',TRUE,'India','2026-01-18',FALSE,TRUE,'India','Yearly',1500000),
+('Data Scientist','Senior Data Scientist','Pune','Indeed','Full-time',TRUE,'India','2026-01-20',FALSE,TRUE,'India','Yearly',2200000),
+('Data Engineer','Data Engineer','Chennai','LinkedIn','Full-time',TRUE,'India','2026-01-22',FALSE,TRUE,'India','Yearly',1400000),
+('Data Engineer','Senior Data Engineer','Bangalore','Naukri','Full-time',TRUE,'India','2026-01-25',FALSE,TRUE,'India','Yearly',2500000),
+('Business Analyst','Business Analyst','Delhi','Indeed','Full-time',FALSE,'India','2026-01-28',TRUE,FALSE,'India','Yearly',800000),
+('Business Analyst','Senior Business Analyst','Mumbai','LinkedIn','Full-time',TRUE,'India','2026-02-01',FALSE,TRUE,'India','Yearly',1300000),
+('SQL Developer','SQL Developer','Chennai','Naukri','Full-time',FALSE,'India','2026-02-03',TRUE,TRUE,'India','Yearly',900000),
+
+('Data Analyst','Data Analyst','New York','LinkedIn','Full-time',TRUE,'USA','2026-02-05',FALSE,TRUE,'USA','Yearly',85000),
+('Data Scientist','Data Scientist','California','Indeed','Full-time',TRUE,'USA','2026-02-08',FALSE,TRUE,'USA','Yearly',130000),
+('Data Engineer','Data Engineer','Texas','LinkedIn','Full-time',TRUE,'USA','2026-02-10',FALSE,TRUE,'USA','Yearly',125000),
+('Business Analyst','Business Analyst','Florida','Glassdoor','Full-time',FALSE,'USA','2026-02-12',TRUE,FALSE,'USA','Yearly',90000),
+('Machine Learning Engineer','ML Engineer','California','LinkedIn','Full-time',TRUE,'USA','2026-02-15',FALSE,TRUE,'USA','Yearly',180000),
+
+('Data Analyst','Junior Data Analyst','London','Indeed','Full-time',TRUE,'UK','2026-02-18',TRUE,TRUE,'UK','Yearly',40000),
+('Data Scientist','Data Scientist','London','LinkedIn','Full-time',TRUE,'UK','2026-02-20',FALSE,TRUE,'UK','Yearly',65000),
+('Data Engineer','Data Engineer','Manchester','Indeed','Full-time',FALSE,'UK','2026-02-22',FALSE,TRUE,'UK','Yearly',70000),
+('Business Analyst','Business Analyst','Birmingham','LinkedIn','Full-time',TRUE,'UK','2026-02-25',TRUE,FALSE,'UK','Yearly',50000),
+('SQL Developer','SQL Developer','London','Indeed','Full-time',TRUE,'UK','2026-02-28',TRUE,TRUE,'UK','Yearly',55000),
+
+('Data Analyst','Data Analyst','Sydney','Seek','Full-time',TRUE,'Australia','2026-03-02',FALSE,TRUE,'Australia','Yearly',95000),
+('Data Scientist','Data Scientist','Melbourne','Seek','Full-time',TRUE,'Australia','2026-03-05',FALSE,TRUE,'Australia','Yearly',120000),
+('Data Engineer','Data Engineer','Sydney','LinkedIn','Full-time',TRUE,'Australia','2026-03-08',FALSE,TRUE,'Australia','Yearly',125000),
+('Business Analyst','Business Analyst','Perth','Seek','Full-time',FALSE,'Australia','2026-03-10',TRUE,FALSE,'Australia','Yearly',85000),
+('Machine Learning Engineer','ML Engineer','Melbourne','LinkedIn','Full-time',TRUE,'Australia','2026-03-12',FALSE,TRUE,'Australia','Yearly',155000),
+
+('Data Analyst','Data Analyst','Toronto','Indeed','Full-time',TRUE,'Canada','2026-03-15',FALSE,TRUE,'Canada','Yearly',80000),
+('Data Scientist','Data Scientist','Toronto','LinkedIn','Full-time',TRUE,'Canada','2026-03-18',FALSE,TRUE,'Canada','Yearly',115000),
+('Data Engineer','Data Engineer','Vancouver','Indeed','Full-time',TRUE,'Canada','2026-03-20',FALSE,TRUE,'Canada','Yearly',118000),
+('Business Analyst','Business Analyst','Montreal','LinkedIn','Full-time',FALSE,'Canada','2026-03-22',TRUE,FALSE,'Canada','Yearly',75000),
+('SQL Developer','SQL Developer','Toronto','Indeed','Full-time',TRUE,'Canada','2026-03-25',TRUE,TRUE,'Canada','Yearly',82000);
